@@ -1,0 +1,113 @@
+/* --- CONTAINER BACKGROUND --- */
+.skills-section {
+  width: 100%;
+  padding: 80px 40px;
+  background-color: #0d0f14;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* --- TEXT GRADIENT TITLE --- */
+.skills-main-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+  background: linear-gradient(to right, #60a5fa, #c084fc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.5px;
+}
+
+/* --- EXACT 4 COLUMNS DESKTOP LAYOUT --- */
+.skills-cards-container {
+  max-width: 1300px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* --- CARD DESIGN STRUCTURE --- */
+.skill-card {
+  background-color: #1a1c23;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  border-radius: 14px;
+  padding: 35px 28px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  background-color: #1e212b;
+}
+
+.card-icon-wrapper {
+  margin-bottom: 20px;
+  display: inline-flex;
+}
+
+.skill-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.skill-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-card ul li {
+  font-size: 0.95rem;
+  color: #e5e7eb;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* --- MULTICOLOR PALETTE THEMES --- */
+
+/* 1. Programming (Blue) */
+.card-blue .card-icon-wrapper, .card-blue h3 { color: #5aa6f0; }
+.card-blue ul li span { color: #5aa6f0; font-weight: bold; }
+
+/* 2. UI/UX Design (Green) */
+.card-green .card-icon-wrapper, .card-green h3 { color: #4ade80; }
+.card-green ul li span { color: #4ade80; font-weight: bold; }
+
+/* 3. Frontend Dev (Pink) */
+.card-pink .card-icon-wrapper, .card-pink h3 { color: #f472b6; }
+.card-pink ul li span { color: #f472b6; font-weight: bold; }
+
+/* 4. Backend Dev (Purple) */
+.card-purple .card-icon-wrapper, .card-purple h3 { color: #c084fc; }
+.card-purple ul li span { color: #c084fc; font-weight: bold; }
+
+.card-cyan .card-icon-wrapper, .card-cyan h3 { color: #22d3ee; }
+.card-cyan ul li span { color: #22d3ee; font-weight: bold; }
+
+/* 6. Tools & Platforms (Orange) */
+.card-orange .card-icon-wrapper, .card-orange h3 { color: #fb923c; }
+.card-orange ul li span { color: #fb923c; font-weight: bold; }
+
+/* 7. Core Concepts (Yellow) */
+.card-yellow .card-icon-wrapper, .card-yellow h3 { color: #facc15; }
+.card-yellow ul li span { color: #facc15; font-weight: bold; }
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+@media (max-width: 1100px) {
+  .skills-cards-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .skills-cards-container {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+}

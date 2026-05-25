@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-main: #0b0f19;       /* Ultra dark navy/black background */
+  --bg-card: #131a26;       /* Clean sleek card color */
+  --text-main: #f3f4f6;     /* Off-white crisp text */
+  --text-muted: #9ca3af;    /* Smooth muted grey for descriptions */
+  --accent: #00f2fe;        /* Cyan glow accent color */
+  --border: rgba(255, 255, 255, 0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  overflow-x: hidden;
+  letter-spacing: -0.02em; /* Modern tight kerning */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

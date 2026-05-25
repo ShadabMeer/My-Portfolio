@@ -1,0 +1,165 @@
+.cert-section {
+    background-color: #0c111d; /* Perfect dark profile canvas */
+    color: #ffffff;
+    padding: 90px 5%;
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    clear: both;
+}
+
+.cert-section-title {
+    font-size: 2.4rem;
+    text-align: center;
+    margin-bottom: 55px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+/* 4 Card Balanced Grid Blueprint */
+.cert-grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px; /* Uniform exact box-spacing array */
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+/* Clean Custom Card Matte Surface */
+.cert-card {
+    background: #1e222b; /* Subtle carbon grey surface match */
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+    box-sizing: border-box;
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.25s ease;
+}
+
+.cert-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(147, 51, 234, 0.3); /* Smooth interactive focus glow */
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Fixed Document Framing Area */
+.cert-img-frame {
+    width: 100%;
+    height: 185px; /* Perfect golden ratio portrait bounding box */
+    background: #ffffff; /* Crisp white document sheet pop layer */
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.cert-img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Restricts raw graphics compression distortion */
+}
+
+.cert-placeholder {
+    width: 100%;
+    height: 100%;
+    background: #283141;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Core Descriptions Wrapping Unit */
+.cert-details {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: left;
+}
+
+/* Bold Custom Header Accents */
+.cert-title {
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.42;
+    margin: 0 0 10px 0;
+    min-height: 44px; /* Uniform height balance structural clip */
+}
+
+/* Elite Typography Color Hex codes */
+.accenture-theme { color: #c084fc; } /* Deep Purple */
+.tata-theme { color: #60a5fa; }      /* Electric Slate Blue */
+.deloitte-theme { color: #4ade80; }  /* Emerald Green */
+.research-theme { color: #22d3ee; }  /* Academic Cyan */
+
+/* Subtitle Organization Node */
+.cert-subtitle {
+    font-size: 0.86rem;
+    color: #e2e8f0; /* Crisp primary subhead focus font */
+    margin: 0 0 12px 0;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+/* Base Body Copy Node */
+.cert-desc {
+    color: #94a3b8; /* Muted flat base text layout */
+    font-size: 0.82rem;
+    line-height: 1.55;
+    margin: 0 0 18px 0;
+    flex-grow: 1; /* Automatically sets footer line items parity grid */
+}
+
+/* Technology Badging Container Base */
+.cert-tags-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+}
+
+/* Individual Tech Tags Pill Layout */
+.cert-tag-badge {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+/* Unified glow configurations for tech tag blocks */
+.accenture-theme-tag { background: rgba(168, 85, 247, 0.12); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.2); }
+.tata-theme-tag { background: rgba(59, 130, 246, 0.12); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.2); }
+.deloitte-theme-tag { background: rgba(34, 197, 94, 0.12); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.2); }
+.research-theme-tag { background: rgba(6, 182, 212, 0.12); color: #22d3ee; border: 1px solid rgba(6, 182, 212, 0.2); }
+
+/* Responsive Grid Adaptation (Tablets viewports) */
+@media (max-width: 1200px) {
+    .cert-grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+}
+
+/* Mobile View Device Adapters */
+@media (max-width: 650px) {
+    .cert-grid-container {
+        grid-template-columns: 1fr;
+    }
+    .cert-img-frame {
+        height: 210px;
+    }
+}

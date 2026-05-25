@@ -1,0 +1,137 @@
+.projects-section {
+    background-color: #070b12; /* Deep dark background */
+    color: #ffffff;
+    padding: 80px 8%;
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    clear: both; /* Doosre sections ko overlap karne se rokega */
+}
+
+.section-title {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Vertical stack for cards */
+.projects-row-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Horizontal Card layout */
+.project-row-card {
+    display: flex;
+    background: rgba(30, 41, 59, 0.4); /* Premium dark container look */
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+    align-items: center;
+    padding: 30px;
+    gap: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-row-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Alternate reverse effect (Ek left me image, ek right me) */
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+/* Image Wrapper Box */
+.project-row-visual {
+    flex: 1.2;
+    height: 280px;
+    min-width: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #111827;
+}
+
+.project-row-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image ko box me stretch hone se bachayega */
+}
+
+/* Content Details Box */
+.project-row-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.project-row-name {
+    font-size: 1.7rem;
+    color: #ffffff;
+    margin: 0 0 15px 0;
+}
+
+.project-row-desc {
+    color: #94a3b8;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* Tech Tags Wrapper */
+.project-row-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.tech-row-tag {
+    background: rgba(96, 165, 250, 0.12);
+    color: #60a5fa;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    border: 1px solid rgba(96, 165, 250, 0.2);
+}
+
+/* Buttons style */
+.project-links {
+    display: flex;
+    gap: 20px;
+}
+
+.project-links a {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+.live-demo { color: #60a5fa; }
+.view-code { color: #a78bfa; }
+
+/* Responsive layout for mobile phones */
+@media (max-width: 900px) {
+    .project-row-card, .row-reverse {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+    .project-row-visual {
+        width: 100%;
+        height: 200px;
+        min-width: 100%;
+    }
+}
